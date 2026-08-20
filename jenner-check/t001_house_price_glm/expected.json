@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T13:45:00Z",
+  "_captured_run_id": "r_f4d4b7f52cc74765bc56ed0723949243",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.import (16 rows, 7 columns).",
+    "NOTE: PROC SGPLOT data=work.import",
+    "NOTE: PROC GLM data=work.import",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

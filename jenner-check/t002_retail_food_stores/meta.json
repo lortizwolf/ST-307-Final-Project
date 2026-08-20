@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_retail_food_stores",
+  "source_file": "Final Project (2).sas",
+  "source_blob_sha": "66f8e6d55071f2ff5a09cea9549d4080034b1ce6",
+  "source_commit": "9fff56a82f31519a62f913d71e5309cbbca92c4d",
+  "notes": "Task 2 of the original script: NY retail food stores analysis (PROC FREQ on county and square_footage, PROC MEANS, PROC SGPLOT/SGPANEL, two PROC GLM fits -- square_footage and log(square_footage+5) by establishment_type). Original PROC IMPORT read a local CSV path that only existed on the author's course sandbox (/home/u63548610/Fall 2023/Retail_Food_Stores.csv) and then renamed spaced column names; replaced with inline DATALINES already using the post-rename column names (county, zip_code, street_number, license_number, operation_type, street_name, square_footage, establishment_type, state) covering 6 NY counties and 4 establishment types. All PROC steps and options left exactly as authored."
+}

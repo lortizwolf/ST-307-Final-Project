@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_house_price_glm",
+  "source_file": "Final Project (2).sas",
+  "source_blob_sha": "66f8e6d55071f2ff5a09cea9549d4080034b1ce6",
+  "source_commit": "9fff56a82f31519a62f913d71e5309cbbca92c4d",
+  "notes": "Task 1 of the original script: house-price regression. Fits SalePrice ~ YearRemodAdd + GrLivArea via PROC GLM after a PROC SGPLOT scatter, on a subset filtered to MoSold > 4. Original PROC IMPORT pulled a CSV from a now-dead NCSU course URL; replaced with inline DATALINES (20 rows) matching the same column names and rough value ranges (Ames-housing-style schema) the script reads. All PROC steps, options, and filtering/derivation logic left exactly as authored."
+}
