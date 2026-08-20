@@ -1,0 +1,36 @@
+          The GLM Procedure          
+
+Number of Observations Read        16
+Number of Observations Used        16
+
+                                 The GLM Procedure                                 
+                           Dependent Variable: saleprice                           
+
+Source                 DF     Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  -----------------  -----------------  --------  --------
+Model                   2  34051000789.95290  17025500394.97645     12.37    0.0010
+Error                  13  17899233585.04709   1376864121.92670                    
+Corrected Total        15  51950234374.99999                                       
+
+R-Square  Coeff Var      Root MSE  SalePrice Mean
+--------  ---------  ------------  --------------
+0.655454   20.11513  37106.119737   184468.750000
+
+Source              DF          Type I SS        Mean Square   F Value    Pr > F
+------------  --------  -----------------  -----------------  --------  --------
+YearRemodAdd         1  21453141326.22618  21453141326.22618     15.58    0.0017
+GrLivArea            1  12597859463.72673  12597859463.72673      9.15    0.0098
+
+Source              DF        Type III SS        Mean Square   F Value    Pr > F
+------------  --------  -----------------  -----------------  --------  --------
+YearRemodAdd         1  13934761403.23678  13934761403.23678     10.12    0.0072
+GrLivArea            1  12597859463.72673  12597859463.72673      9.15    0.0098
+
+                      Parameter Estimates                       
+
+Parameter           Estimate  Standard Error   t Value  Pr > |t|
+------------  --------------  --------------  --------  --------
+Intercept     -3105469.42214    993196.99638     -3.13    0.0080
+YearRemodAdd      1603.75585       504.12012      3.18    0.0072
+GrLivArea           68.67964        22.70519      3.02    0.0098
+

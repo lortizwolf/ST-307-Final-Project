@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-20T13:50:00Z",
+  "_captured_run_id": "r_1242549d23164ac1b14b862a39c821b4",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 20 observations, 9 variables",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC SGPLOT data=work.import",
+    "NOTE: PROC SGPANEL data=work.import",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

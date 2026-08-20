@@ -1,0 +1,127 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.import
+Observations:  20
+Variables:     9
+
+Variables (in alphabetical order):
+
+  #  Variable            Type    Len  Format  Label
+---  ------------------  ----  -----  ------  -----
+  1  county              Char     20          
+  2  establishment_type  Char      6          
+  3  license_number       Num      8          
+  4  operation_type      Char     10          
+  5  square_footage       Num      8          
+  6  state               Char      2          
+  7  street_name         Char     20          
+  8  street_number        Num      8          
+  9  zip_code             Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+county     Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+Erie               2     10.00            2        10.00
+Kings              6     30.00            8        40.00
+Monroe             2     10.00           10        50.00
+NewYork            4     20.00           14        70.00
+Queens             4     20.00           18        90.00
+Suffolk            2     10.00           20       100.00
+                                                   The FREQ Procedure
+
+square_footage    Frequency
+----------------------------
+690                       1
+700                       1
+780                       1
+800                       1
+850                       1
+900                       1
+950                       2
+1000                      1
+1050                      1
+1100                      1
+1150                      1
+1200                      1
+1250                      1
+1300                      1
+1400                      1
+1500                      1
+1600                      1
+350000                    1
+500000                    1
+                                                  The MEANS Procedure
+
+ Variable              N              Mean            Std Dev         Minimum            Maximum
+ -----------------------------------------------------------------------------------------------
+ square_footage       20     43458.5000000     132734.1674680     690.0000000     500000.0000000
+ -----------------------------------------------------------------------------------------------
+
+              The GLM Procedure              
+           Class Level Information           
+
+Class                 Levels  Values         
+------------------  --------  ---------------
+establishment_type         4  A JABC JAC JACK
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                                 The GLM Procedure                                  
+                         Dependent Variable: square_footage                         
+
+Source                 DF      Sum of Squares        Mean Square   F Value    Pr > F
+---------------  --------  ------------------  -----------------  --------  --------
+Model                   3   40350837103.80949  13450279034.60316      0.73    0.5485
+Error                  16  294397987951.19043  18399874246.94940                    
+Corrected Total        19  334748825054.99994                                       
+
+R-Square  Coeff Var       Root MSE  square_footage Mean
+--------  ---------  -------------  -------------------
+0.120541  312.12798  135646.136130         43458.500000
+
+Source                    DF          Type I SS        Mean Square   F Value    Pr > F
+------------------  --------  -----------------  -----------------  --------  --------
+establishment_type         3  40350837103.80949  13450279034.60316      0.73    0.5485
+
+Source                    DF        Type III SS        Mean Square   F Value    Pr > F
+------------------  --------  -----------------  -----------------  --------  --------
+establishment_type         3  40350837103.80951  13450279034.60317      0.73    0.5485
+
+              The GLM Procedure              
+           Class Level Information           
+
+Class                 Levels  Values         
+------------------  --------  ---------------
+establishment_type         4  A JABC JAC JACK
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+                            The GLM Procedure                             
+               Dependent Variable: log_square_footage_plus5               
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        12.15557      4.05186      1.21    0.3394
+Error                  16        53.74226      3.35889                    
+Corrected Total        19        65.89783                                 
+
+R-Square  Coeff Var  Root MSE  log_square_footage_plus5 Mean
+--------  ---------  --------  -----------------------------
+0.184461   24.28886  1.832728                       7.545548
+
+Source                    DF  Type I SS  Mean Square   F Value    Pr > F
+------------------  --------  ---------  -----------  --------  --------
+establishment_type         3   12.15557      4.05186      1.21    0.3394
+
+Source                    DF  Type III SS  Mean Square   F Value    Pr > F
+------------------  --------  -----------  -----------  --------  --------
+establishment_type         3     12.15557      4.05186      1.21    0.3394
+
